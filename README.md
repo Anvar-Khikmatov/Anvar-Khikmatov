@@ -15,6 +15,7 @@ Currently working through The Odin Project with a focus on shipping real project
 
 ![HTML](https://skillicons.dev/icons?i=html "HTML")
 ![CSS](https://skillicons.dev/icons?i=css "CSS")
+![Tailwind CSS](https://skillicons.dev/icons?i=tailwind "Tailwind CSS")
 ![JavaScript](https://skillicons.dev/icons?i=js "JavaScript")
 ![C](https://skillicons.dev/icons?i=c "C")
 ![Git](https://skillicons.dev/icons?i=git "Git")
